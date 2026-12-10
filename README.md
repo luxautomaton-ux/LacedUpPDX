@@ -1,3 +1,46 @@
+<!-- lux-premium-readme-20261210 -->
+
+<p align="center">
+
+  <img src="public/media/graphics/laced-up-type-logo-one-line-full-color.png" alt="LACED UP PDX logo" width="230">
+
+</p>
+<h1 align="center">LACED UP PDX</h1>
+
+<h3 align="center">Community. Culture. Connection.</h3>
+
+<p align="center"><b>Laced Up PDX · Public website</b></p>
+
+<p align="center"><img src="public/media/featured/community-2017.jpg" alt="Existing product artwork" width="100%"></p>
+
+---
+
+## Product overview
+
+Public-facing Laced Up PDX community website, built with Vite, React and Tailwind.
+
+## Archive & release record
+
+Public website repository; no private studio materials are included. Documentation is staged on a separate branch to avoid triggering GitHub Pages deployment.
+
+## Visual showcase
+
+<table><tr>
+
+<td width="50%"><img src="public/media/featured/community-art.jpg" alt="Community artwork"><br><b>Community artwork</b></td>
+
+<td width="50%"><img src="public/media/events-archive/back-2-school-event.jpg" alt="Community event archive"><br><b>Community event archive</b></td>
+
+</tr></table>
+
+Existing product artwork or concept images; not newly captured live screenshots.
+
+---
+
+## Original technical documentation
+
+The existing repository documentation is retained below without source changes.
+
 # Laced Up PDX
 
 A modern, responsive Laced Up PDX website prototype built with Vite, React, and Tailwind. The visual system translates the supplied athletic poster references into a readable black, yellow, and white web experience.
@@ -32,3 +75,8 @@ Run LacedUp Studio at `http://127.0.0.1:4177` alongside this website at `http://
 To point the public build at a different authorized Studio service, set `VITE_STUDIO_BRIDGE_URL` to its `/api/bridge` URL before building.
 
 See [HOSTINGER-HANDOFF.md](./HOSTINGER-HANDOFF.md) and [migration/media-manifest.json](./migration/media-manifest.json).
+
+
+---
+
+© 2026 · Company-owned materials reserved. Third-party rights remain with their respective owners.
